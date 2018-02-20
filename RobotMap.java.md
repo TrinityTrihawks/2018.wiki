@@ -1,0 +1,1 @@
+Robot maps is the archive of all the integers used in all of the code, for example, if you needed to find  int talonwheel_backright, then you would go the Robot maps to find the variable, in this case, talonWheel_backright =1.
